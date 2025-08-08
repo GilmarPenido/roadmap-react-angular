@@ -1,0 +1,127 @@
+
+# Roadmap Avançado (React + Angular) — Checklist e Recursos
+
+**Objetivo:** transformar conhecimento intermediário em nível sênior em React e Angular.  
+**Formato:** checklist por tópicos; em cada item há descrição aprofundada, tarefas práticas e recursos recomendados.
+
+---
+
+## Como usar este arquivo
+- Marque cada checkbox conforme completar.
+- Para cada tópico: estude a descrição, faça os exercícios práticos e consulte os recursos.
+- Use o cronograma sugerido do roadmap original (6 meses como referência) ou adapte conforme sua disponibilidade.
+
+---
+
+# ✅ Checklist principal (marque ao finalizar)
+
+## Fase 1 — Fundamentos avançados
+- [ ] **React — Hooks avançados**: entender `useMemo`, `useCallback`, `useLayoutEffect`, `useImperativeHandle`, `useTransition`, `useDeferredValue`.
+  - **Tarefa prática:** reimplemente mini-hooks (`useState`, `useEffect`) e crie um hook customizado de debounce.
+  - **Recursos:** React Hooks reference (https://react.dev/reference/react/hooks), artigo deep-dive React Fiber (https://blog.logrocket.com/deep-dive-react-fiber/).
+- [ ] **React — Internals (Reconciler / Fiber)**: estudar Fiber, reconciliation e como as atualizações são priorizadas.
+  - **Tarefa prática:** criar exemplos que mostram prioridade de atualização (transitions).
+- [ ] **Angular — Change Detection & Lifecycles**: dominar `OnPush`, `Default`, `ngZone`, e hooks do ciclo de vida.
+  - **Tarefa prática:** refatore components para OnPush e meça mudanças com Angular DevTools.
+  - **Recursos:** Angular guide (https://angular.dev/guide/ssr) — use a documentação oficial para fundamentos de ciclo de vida e SSR.
+- [ ] **Angular — RxJS avançado**: `switchMap`, `mergeMap`, `concatMap`, `exhaustMap`, `shareReplay`, Subjects.
+  - **Tarefa prática:** criar um serviço que trate requisições concorrentes com operadores adequados.
+  - **Recursos:** RxJS operators docs (https://rxjs.dev/api/operators), blog do Angular University (https://blog.angular-university.io/rxjs-higher-order-mapping/).
+
+## Fase 2 — Arquitetura e Padrões
+- [ ] **Design patterns aplicados** (Container/Presenter, Observer, Factory).
+  - **Prática:** modularizar um app (separar apresentação / lógica / serviços).
+- [ ] **Monorepo & Modularização** (Nx)
+  - **Recursos:** Nx monorepo tutorials (https://nx.dev/getting-started/tutorials).
+- [ ] **Micro-frontends — Module Federation / Single-SPA**
+  - **Tarefa prática:** montar 2 apps (host + remote) com Module Federation.
+  - **Recursos:** Webpack Module Federation (https://webpack.js.org/concepts/module-federation/), module-federation.io.
+
+## Fase 3 — Performance e otimização
+- [ ] **Ferramentas**: Lighthouse, React Profiler, Angular DevTools.
+- [ ] **Técnicas**: code-splitting, lazy-loading, memoização, `trackBy`, `OnPush`.
+  - **Prática:** melhorar um projeto para reduzir bundle + TTFB.
+
+## Fase 4 — Testes avançados
+- [ ] **Unit tests**: Jest + React Testing Library (React); TestBed + Jasmine (Angular).
+  - **Recursos:** React Testing Library docs (https://testing-library.com/docs/react-testing-library/intro/), Jest React tutorial (https://jestjs.io/docs/tutorial-react).
+- [ ] **E2E**: Cypress ou Playwright. Criar pipelines de CI para rodar testes.
+  - **Recursos:** Cypress / Playwright comparisons and docs.
+
+## Fase 5 — SSR / SSG / SEO
+- [ ] **React**: Next.js — SSR, SSG, ISR.
+  - **Recursos:** Next.js docs (https://nextjs.org/docs/pages/building-your-application/rendering/server-side-rendering)
+- [ ] **Angular**: Angular Universal / SSR.
+  - **Recursos:** Angular SSR docs (https://angular.dev/guide/ssr)
+
+## Fase 6 — Integrações (APIs, Auth, Realtime)
+- [ ] **GraphQL** (Apollo/Urql) e REST; subscriptions (GraphQL) para realtime.
+- [ ] **Auth**: OAuth2, OpenID Connect, JWT flows.
+- [ ] **WebSockets**: subir um chat com reconnection e backpressure.
+
+## Fase 7 — Segurança e Boas Práticas
+- [ ] **XSS/CSRF**: sanitização, CORS, Content Security Policy.
+- [ ] **Arquitetura de permissão**: RBAC e validação no backend.
+
+## Fase 8 — Deploy, CI/CD e Monitoramento
+- [ ] **CI/CD**: GitHub Actions templates para build/test/deploy.
+- [ ] **Deploy**: Vercel, Netlify, AWS Amplify, Firebase Hosting.
+- [ ] **Monitoramento**: Sentry, Lighthouse CI, performance budgets.
+
+---
+
+# 📚 Recursos recomendados por tópico (links selecionados)
+- React docs — Hooks & core: https://react.dev/reference/react/hooks. citeturn0search4  
+- Deep-dive React Fiber (artigo): https://blog.logrocket.com/deep-dive-react-fiber/. citeturn0search1  
+- Redux Toolkit (state management): https://redux-toolkit.js.org/. citeturn0search2  
+- Next.js SSR/ISR docs: https://nextjs.org/docs/pages/building-your-application/rendering/server-side-rendering. citeturn0search3  
+- Angular SSR & guides: https://angular.dev/guide/ssr. citeturn1search6  
+- NgRx (state for Angular): https://ngrx.io/. citeturn1search2  
+- RxJS operators reference: https://rxjs.dev/api/operators. citeturn1search8  
+- Webpack Module Federation: https://webpack.js.org/concepts/module-federation/. citeturn2search1  
+- Nx monorepo tutorials: https://nx.dev/getting-started/tutorials. citeturn2search2  
+- React Testing Library: https://testing-library.com/docs/react-testing-library/intro/. citeturn2search11  
+- Jest React tutorial: https://jestjs.io/docs/tutorial-react. citeturn2search8
+
+---
+
+# 📖 Livros e canais recomendados
+**Livros**
+- *Pure React* — (various authors; procure a recent edition) — ótimo para consolidar padrões de componentes.  
+- *Design Patterns: Elements of Reusable Object-Oriented Software* — clássico para patterns (aplicável ao front-end).  
+- *RxJS in Action* — para dominar programação reativa.  
+- *Learning React* (O'Reilly) — boa referência prática.
+
+**Canais / autores**
+- **Kent C. Dodds** — artigos e cursos sobre testing e patterns.  
+- **Dan Abramov** (Overreacted blog) — excelente para internals do React.  
+- **Academind** / **Traversy Media** — vídeos práticos (YouTube).  
+- **Angular University** — cursos profundas sobre Angular e RxJS.  
+- **LogRocket Blog** — artigos técnicos e estudos de caso.
+
+---
+
+# 🔭 Tópicos extras / ultra-avançados (após dominar o roadmap)
+- Signals e futuras APIs do Angular (Reactive primitives).  
+- React Server Components (RSC) e streaming SSR.  
+- Compilação AOT avançada e análise de bundles (AST transforms).  
+- Observability: OpenTelemetry para front-end + tracing distribuído.  
+- WebAssembly interop para partes críticas de performance.  
+- Arquitetura de feature flags e rollout progressivo.
+
+---
+
+# Plano de ação imediato (primeiras 4 semanas)
+1. Semana 1 — Fase 1: hooks avançados + reimplementar hooks.  
+2. Semana 2 — Fase 1: Angular change detection + RxJS.  
+3. Semana 3 — Fase 2: monorepo básico com Nx, Module Federation tutorial rápido.  
+4. Semana 4 — Fase 3: profiling e otimizações (real project).
+
+---
+
+**Observações finais:** criei este documento como um checklist prático com recursos selecionados. Se quiser, eu posso:
+- Gerar uma versão em PDF ou Word deste mesmo conteúdo;  
+- Transformar a checklist numa planilha interativa (CSV/Excel) com campos de progresso;  
+- Gerar um cronograma detalhado por semana (tarefas diárias).
+
+---
